@@ -9,6 +9,9 @@
   flex-shrink: 0;
   align-self: stretch;
 }
+.side-nav{
+  display: none;
+}
 .burger {
   display: none;
 }
@@ -56,6 +59,29 @@
     height: 28px;
     aspect-ratio: 5/4;
   }
+  /* .side-nav{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+    background-color:blue;
+  }
+  .side-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    height: 100%;
+  }
+  .side-img{
+    text-align: start;
+    margin-top:25px ;
+    margin-left: 10px;
+  }
+  .side-text{
+    padding: 10px;
+  } */
 }
 
 .nav-button {

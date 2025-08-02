@@ -4,8 +4,12 @@ import  logo from"../assets/logo.svg"
 import {Link} from "react-router-dom"
 import Home from "./Home";
 import burger from "../assets/burger.svg"
+
 function Navbar(){
+     
+  
     return(
+        <>
         <div className="one">
             <div className="nav-mob">
             <div className="logo"><img src={logo} alt="" /></div>
@@ -20,6 +24,21 @@ function Navbar(){
                 <button className="nav-button"><div className="nav-button-text">CONTACT</div></button>
             </div>
          </div>
+         
+        <div className="side-nav">
+            <div className="side-img">
+            <div><img src={logo} alt="" /></div>
+            </div>
+            <div className="side-content">
+                <div className="side-text">Home</div>
+                <div className="side-text">Products</div>
+                <div className="side-text">About</div>
+            </div>
+            
+        </div>
+    
+      
+      </>
      );
 }
 export default Navbar
